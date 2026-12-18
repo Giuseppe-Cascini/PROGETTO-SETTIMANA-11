@@ -1,26 +1,16 @@
-import { Container, Row, Col, Button, ProgressBar, Image } from "react-bootstrap";
+import { Container, Row, Col, Button, ProgressBar, Image, } from "react-bootstrap";
 import { useSelector, useDispatch } from "react-redux";
 import { useRef, useState, useEffect } from "react";
 
-import {
-    cambiaRiproduzione,
-    setIsPlaying
-} from "../redux/slices/playerSlice";
+import { cambiaRiproduzione, setIsPlaying } from "../redux/slices/playerSlice";
 
-import {
-    FaRandom,
-    FaStepBackward,
-    FaPlay,
-    FaPause,
-    FaStepForward,
-    FaRedo
-} from "react-icons/fa";
+import { FaRandom, FaStepBackward, FaPlay, FaPause, FaStepForward, FaRedo } from "react-icons/fa";
 
 const Player = () => {
 
     const dispatch = useDispatch();
 
-    
+  
     const { branoCorrente: brano, isPlaying } = useSelector(
         state => state.player
     );
@@ -31,7 +21,7 @@ const Player = () => {
     const [durata, setDurata] = useState(0);
     const [ripeti, setRipeti] = useState(false);
 
-    
+   
     const handlePlay = () => {
         dispatch(cambiaRiproduzione());
     };
