@@ -22,7 +22,7 @@ const SearchBar = () => {
                 <Form.Control
                     type="search"
                     placeholder="Cerca(minimo 3 caratteri)..."
-                    className="bg-dark text-light"
+                    className="bg-dark text-light border-secondary"
                     data-bs-theme="dark"
                     value={ricerca}
                     onChange={(e) => setRicerca(e.target.value)}
@@ -32,8 +32,9 @@ const SearchBar = () => {
                     type="submit"
                     variant="outline-secondary"
                     disabled={ricerca.trim().length < 3}
+                    className="bg-dark border-secondary"
                 >
-                    GO
+                    🔍
                 </Button>
 
             </InputGroup>
